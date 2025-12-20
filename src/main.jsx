@@ -5,6 +5,7 @@ import App from "./App.jsx";
 import Profile from "./Profile.jsx";
 import Popeye from "./Popeye.jsx";
 import Spinach from "./Spinach.jsx";
+import DefaultProfile from "./DefaultProfile.jsx";
 
 const router = createBrowserRouter([
   {
@@ -15,6 +16,7 @@ const router = createBrowserRouter([
     path: "profile",
     element: <Profile />,
     children: [
+      { index: true, element: <DefaultProfile /> },
       { path: "popeye", element: <Popeye /> },
       { path: "spinach", element: <Spinach /> },
     ],
