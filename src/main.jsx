@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import App from "./App.jsx";
 import Profile from "./Profile.jsx";
+import Popeye from "./Popeye.jsx";
+import Spinach from "./Spinach.jsx";
 
 const router = createBrowserRouter([
   {
@@ -12,6 +14,10 @@ const router = createBrowserRouter([
   {
     path: "profile",
     element: <Profile />,
+    children: [
+      { path: "popeye", element: <Popeye /> },
+      { path: "spinach", element: <Spinach /> },
+    ],
   },
 ]);
 
